@@ -1,0 +1,23 @@
+{
+  "posts/post-with-code/index.qmd": {
+    "index.html": "ff181112"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "a7642cf6"
+  },
+  "posts/ORproject/ORproject.qmd": {
+    "ORproject.html": "3d59c52d"
+  },
+  "index.qmd": {
+    "index.html": "d10e0309"
+  },
+  "about.qmd": {
+    "about.html": "e96e0a55"
+  },
+  "resume.qmd": {
+    "resume.html": "98c8bdd6"
+  },
+  "projects.qmd": {
+    "projects.html": "78e7f137"
+  }
+}

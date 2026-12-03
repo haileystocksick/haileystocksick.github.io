@@ -1,0 +1,16 @@
+---
+title: "Hailey Stocksick"
+image: IMG_0500.jpeg
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/haileystocksick
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/hailey-stocksick
+    - icon: inboxes
+      text: Contact
+      href: mailto:hs055@uark.edu
+---
